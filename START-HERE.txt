@@ -1,0 +1,66 @@
+hype.sinhala  /  v1.1.0  /  GitHub release kit
+
+App එක විවෘත කරන්න
+
+release-assets ෆෝල්ඩරයේ තියෙන Windows ZIP එක extract කරලා
+hype.sinhala.exe විවෘත කරන්න. Install කරන්න අවශ්‍ය නැහැ.
+Windows keyboard එක ENG කරලා sixhala ලියන්න. සිංහල කියලා පෙනෙයි.
+බින්දුව (ං) ලියන්න x ඔබන්න. අනෙක් අකුරු බලන්න F1 ඔබන්න.
+
+GitHub එකට දාන්න
+
+1. https://github.com/new වෙත ගිහින් hype.sinhala නමින් හිස් repository එකක් හදන්න.
+   GitHub එකෙන් අලුතින් README file එකක් හදන්න අවශ්‍ය නැහැ. ඒක දැනටමත් ඇතුළත්.
+   Public හෝ Private තෝරන්න කලින් source code එක කාට පේන්න ඕනද තීරණය කරන්න.
+
+2. මේ ZIP එකේ hype.sinhala ෆෝල්ඩරය ඇතුළේ තියෙන files සහ folders පමණක්
+   repository එකේ මුලට දාන්න. README.md එක මුලින්ම පේන්න ඕන.
+   .github ෆෝල්ඩරයත් ඇතුළත් වුණාද බලන්න. Git commands පහළින් තියෙනවා.
+   release-assets සහ මේ උපදෙස් file එක repository එකට දාන්න අවශ්‍ය නැහැ.
+
+3. Releases හරහා Draft a new release තෝරන්න. Tag එක v1.1.0 ලෙසත්
+   title එක hype.sinhala v1.1.0 ලෙසත් දාන්න.
+   hype.sinhala/docs/RELEASE_NOTES.md එකේ text එක description එකට දාන්න.
+
+4. release-assets ඇතුළේ තියෙන Windows ZIP එක සහ SHA256SUMS.txt දෙකම
+   release එකට attach කරන්න. පරීක්ෂා කරලා Publish release තෝරන්න.
+
+විකල්පයක් ලෙස Actions යටතේ Draft Windows release workflow එක run කරන්න.
+එය අලුත් build එකක් හදලා draft එකට ZIP සහ checksum එක එකතු කරනවා.
+එතකොට 3 සහ 4 හි අතින් files එකතු කරන කොටස අවශ්‍ය නැහැ.
+Workflow එකෙන් හදපු draft එක පරීක්ෂා කරලා publish කරන්න.
+
+Source code එකට open-source license එකක් තෝරලා නැහැ.
+අවශ්‍ය නම් publish කරන්න කලින් ඔයා කැමති license එක එකතු කරන්න.
+මෙම EXE එකට digital signature එකක් නැහැ. Font files ඇතුළත් කරලා නැහැ.
+
+ENGLISH PUBLISHING NOTES
+
+The project is in hype.sinhala/. The ready-to-upload release assets are in
+release-assets/. No account credentials, publishing keys or font files are
+included. There is no remote configured and no open-source license selected.
+
+For an empty GitHub repository, open a terminal inside the extracted
+hype.sinhala folder. Replace YOUR-USERNAME with the owner name from GitHub.
+
+    git init -b main
+    git add .
+    git status
+    git commit -m "Release hype.sinhala v1.1.0"
+    git remote add origin https://github.com/YOUR-USERNAME/hype.sinhala.git
+    git push -u origin main
+
+These commands assume that Git is installed and your author name and email
+are set. Review the listed files before committing. Authenticate with GitHub
+through your normal Git client.
+
+To release manually, use tag v1.1.0, title hype.sinhala v1.1.0, the text in
+docs/RELEASE_NOTES.md, and both files in release-assets/. Alternatively,
+run Actions > Draft Windows release on the default branch. It builds a fresh
+ZIP with a matching checksum and creates a draft for review. Choose one
+method per version. Only publish after checking the draft.
+
+The source project includes build.cmd, a PowerShell 7 test and packaging
+script, two GitHub workflows, icon artwork, screenshots and documentation.
+See docs/RELEASING.md for later versions.
+

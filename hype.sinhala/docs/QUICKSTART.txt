@@ -1,0 +1,62 @@
+hype.sinhala   /   v1.1.0   /   Windows
+
+සිංහලෙන් ලියමු
+
+1. ZIP එක extract කරලා hype.sinhala.exe විවෘත කරන්න.
+2. Windows keyboard එක ENG තියාගන්න. App එකේ Phonetic සහ Unicode font
+   මුලින්ම තෝරලා තියෙනවා. Caps Lock off කරලා අකුරු ගහන්න.
+3. s, i, x එකින් එක ඔබන්න. ස් → සි → සිං ලෙස වෙනස් වෙයි.
+   දිගටම hala ගැහුවම සිංහල කියලා පෙනෙයි. Convert ඔබන්න ඕන නැහැ.
+4. Copy text ඔබලා සිංහල අකුරු ඕන තැනට paste කරන්න.
+5. තවත් අකුරු සහ පිලි බලන්න F1 ඔබන්න. ලොකු අකුරු සඳහා Shift භාවිත කරන්න.
+
+x      ං       X      ඞ       H      ඃ       A      ඇ       Aa     ඈ
+da     ඩ       dha    ද       dhha   ධ       tha    ත       thaa   තා
+ka     ක       kaa    කා      kA     කැ      kAa    කෑ      kR     කෘ
+sixhala           සිංහල
+aayuboowan        ආයුබෝවන්
+shrii laxkaa      ශ්‍රී ලංකා
+mama liyanawaa    මම ලියනවා
+
+පරණ FM අකුරු සඳහා
+
+සිංහල ලියා අවසන් වූ පසු Convert ඔබන්න. FM අකුරු ඉබේම copy වෙනවා.
+Word හෝ Photoshop වැනි වැඩසටහනකට paste කරන්න. එතැන FM Abhaya
+හෝ ගැළපෙන FM font එකක් යොදන්න. පරණ FM ලිපියක් සිංහල Unicode කරන්න
+Legacy font තෝරලා අකුරු paste කරන්න. To Unicode ඔබද්දී සිංහල copy වෙනවා.
+
+QUICK START
+
+Extract the ZIP and open hype.sinhala.exe on Windows 10 or 11 with .NET
+Framework 4.8 or later. The app works offline. This portable build is
+unsigned. No installer, font files or account are required to type Unicode.
+
+Use the Windows English keyboard. Phonetic starts automatically. Type
+sixhala for සිංහල. Use lowercase x for ං. Use Shift for capital keys.
+Typing sinhala produces සින්හල because n is a consonant. The keyboard
+does not guess words. Use the English button to insert English at the cursor.
+
+Paste and Ctrl+V insert the original text. Paste as keys interprets copied
+Latin letters as phonetic keystrokes. Protect English words with [[...]]
+when using Paste as keys or decoding an old FM document.
+
+Copy text and Save .txt use the selected tab. Choose Legacy font to copy
+FM codes, or Unicode font to copy normal Sinhala. Split view shows both.
+The </> button reveals the FM codes when an FM preview font is available.
+Without a suitable font, the app displays the codes directly. In FM output
+apply an English font to marked English words and remove their brackets.
+Check unusual combinations before printing. Keep your original file.
+
+SHORTCUTS
+
+Ctrl+1 / 2 / 3   Phonetic / Wijesekara / English
+Ctrl+R           Convert to the other format and copy the result
+Ctrl+B           Toggle split view
+Ctrl+Enter       Copy all text on the active tab
+Ctrl+Shift+V     Paste as phonetic keys
+Ctrl+O / Ctrl+S  Open a plain-text file / save active text as UTF-8
+Ctrl+L / Ctrl+Z  Clear / undo
+Ctrl+0           Reset text size
+F1 / Esc         Open / close the keyboard guide
+
+Save or copy your text before closing. Drafts only last for this session.

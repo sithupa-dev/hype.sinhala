@@ -1,0 +1,37 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Stretch="Uniform">
+  <Canvas Width="228" Height="154">
+    <Ellipse Canvas.Left="32" Canvas.Top="24" Width="168" Height="112" Fill="#126A52EB"/>
+    <Path Data="M 21,96 C 8,61 90,42 166,56 C 211,64 225,80 210,96 C 197,112 149,119 104,117 C 61,116 28,108 21,96 Z"
+          Stroke="#89937CEB" StrokeThickness="1.1" StrokeDashArray="3 4">
+      <Path.RenderTransform><RotateTransform Angle="-14" CenterX="114" CenterY="85"/></Path.RenderTransform>
+    </Path>
+    <Border Canvas.Left="52" Canvas.Top="29" Width="83" Height="94" CornerRadius="15" BorderBrush="#BDB0FF" BorderThickness="1.4"
+            Background="#F1EEFF" RenderTransformOrigin=".5,.5">
+      <Border.RenderTransform><RotateTransform Angle="-14"/></Border.RenderTransform>
+      <Grid>
+        <TextBlock Foreground="#8063E9" FontFamily="Georgia" FontSize="48" FontStyle="Italic" Text="a" Margin="19,3,0,0"/>
+        <Border Background="#CCBFFF" CornerRadius="1.5" Height="3" Width="38" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="17,66,0,0"/>
+        <Border Background="#D7CFFF" CornerRadius="1.5" Height="3" Width="25" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="17,74,0,0"/>
+      </Grid>
+    </Border>
+    <Border Canvas.Left="97" Canvas.Top="37" Width="84" Height="94" CornerRadius="15" RenderTransformOrigin=".5,.5">
+      <Border.RenderTransform><RotateTransform Angle="11"/></Border.RenderTransform>
+      <Border.Background>
+        <LinearGradientBrush StartPoint="0,0" EndPoint=".8,1">
+          <GradientStop Color="#967CFB" Offset="0"/><GradientStop Color="#6546EF" Offset="1"/>
+        </LinearGradientBrush>
+      </Border.Background>
+      <Grid>
+        <TextBlock Foreground="White" FontFamily="Nirmala UI" FontSize="43" Text="අ" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,1,0,0"/>
+        <Border Background="#C5BAFF" CornerRadius="2" Height="3.5" Width="48" VerticalAlignment="Top" Margin="0,70,0,0"/>
+        <Border Background="#9482FC" CornerRadius="2" Height="3.5" Width="29" VerticalAlignment="Top" Margin="0,78,18,0"/>
+      </Grid>
+    </Border>
+    <Path Fill="#24BCA1" Data="M170 7 Q171 20 184 21 Q171 22 170 35 Q169 22 156 21 Q169 20 170 7Z"/>
+    <Path Fill="#9683F9" Data="M36 23 Q37 32 46 33 Q37 34 36 43 Q35 34 26 33 Q35 32 36 23Z"/>
+    <Path Fill="#FFAF77" Data="M58 119 Q59 128 68 129 Q59 130 58 139 Q57 130 48 129 Q57 128 58 119Z"/>
+    <Ellipse Canvas.Left="191" Canvas.Top="107" Width="7" Height="7" StrokeThickness="1.7" Stroke="#9B8CED"/>
+    <Ellipse Canvas.Left="133" Canvas.Top="12" Width="5" Height="5" Fill="#F4BC6D"/>
+    <Ellipse Canvas.Left="29" Canvas.Top="77" Width="5" Height="5" Fill="#35D4BA"/>
+  </Canvas>
+</Viewbox>
